@@ -11,7 +11,7 @@
 
 ## About me:
 
-I am a full stack software engineer who came from a solid nutritional science background with enthusiasm to build up a project from backend to frontend.
+
 
 
 ## Languages:
